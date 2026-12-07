@@ -12,15 +12,11 @@ Me chamo Fernanda Souza, moro em Mauá - SP e sou desenvolvedora Front-end, apai
 
 💡 Acredito no aprendizado contínuo, na troca de conhecimento e na importância de escrever código simples, organizado e sustentável.
 
-<br>
-
 ## ✨ Curiosidades
 
 - Nas horas vagas, gosto de ler ou assistir séries.
 - Fã de Harry Potter (After all this time? Always!).
 - Entusiasta em tecnologia e sempre buscando novos desafios e oportunidades para crescer profissionalmente!
-
-<br>
 
 ## 🚀 Projetos em destaque
 
@@ -43,8 +39,6 @@ E-commerce fictício com fluxo completo de navegação, incluindo home, departam
 ### To Do List
 
 Aplicação de gerenciamento de tarefas desenvolvida com ReactJS, com funcionalidades de criação, ordenação, fixação, remoção, conclusão e busca de tarefas. [Repositório](https://github.com/FehSouza/todo-react) | [Deploy](https://to-do-feh.netlify.app/)
-
-<br>
 
 ## 📚 Skills
 
@@ -92,13 +86,7 @@ Aplicação de gerenciamento de tarefas desenvolvida com ReactJS, com funcionali
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-453E2B?style=for-the-badge&logo=zustand&logoColor=white)
 
-<br>
-
 ## 📫 Contatos
 
-<a href="https://www.linkedin.com/in/fernanda-silva-de-souza/">
-  <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:fernanda.souza142010@gmail.com">
-  <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernanda-silva-de-souza/)
+[![Gmail](https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fernanda.souza142010@gmail.com)
